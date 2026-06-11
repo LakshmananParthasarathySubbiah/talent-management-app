@@ -1,0 +1,27 @@
+# Python virtual environment
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+backend/db_data/
+
+# Frontend node_modules and builds
+frontend/node_modules/
+frontend/dist/
+frontend/.svelte-kit/
+frontend/.next/
+frontend/out/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+frontend/.env.local
+
+# IDEs and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
