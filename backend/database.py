@@ -1,7 +1,7 @@
 from sqlmodel import SQLModel, create_engine, Session
 from typing import Generator
 
-DATABASE_URL = "postgresql://postgres@localhost:5434/talentboard"
+DATABASE_URL = "sqlite:///talentboard.db"
 
 engine = create_engine(DATABASE_URL, echo=True)
 
