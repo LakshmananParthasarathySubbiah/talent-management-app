@@ -24,7 +24,7 @@ export default function Verify2FA() {
         headers: {
           'Content-Type': 'application/json',
         },
-        body: JSON.stringify({ email, otp_code: otpCode }),
+        body: JSON.stringify({ email, code: otpCode }),
       });
 
       const data = await response.json();
@@ -51,7 +51,7 @@ export default function Verify2FA() {
         <div className="text-center mb-8">
           <h1 className="text-3xl font-bold text-white mb-2">Two-Factor Verification</h1>
           <p className="text-gray-400">
-            Enter the 6-digit code printed to the server console{email ? ` for ${email}` : ''}.
+            Open your authenticator app and enter the 6-digit code{email ? ` for ${email}` : ''}.
           </p>
         </div>
 

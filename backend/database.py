@@ -1,7 +1,13 @@
+import os
 from sqlmodel import SQLModel, create_engine, Session
 from typing import Generator
+from dotenv import load_dotenv
 
-DATABASE_URL = "sqlite:///talentboard.db"
+load_dotenv(override=True)
+
+DATABASE_URL = os.getenv("DATABASE_URL")
+if not DATABASE_URL:
+    raise RuntimeError("DATABASE_URL is not set in .env")
 
 engine = create_engine(DATABASE_URL, echo=True)
 

@@ -51,8 +51,8 @@ export default function Register() {
         return;
       }
 
-      // Account created but inactive — user must enter the OTP printed to the server console
-      navigate(`/activate?email=${encodeURIComponent(email)}`);
+      // Account created — redirect to TOTP setup
+      navigate(`/setup-2fa?email=${encodeURIComponent(email)}`);
     } catch (err) {
       setError('An error occurred during registration.');
     }

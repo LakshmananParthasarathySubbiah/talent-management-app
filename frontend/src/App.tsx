@@ -2,7 +2,7 @@ import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-d
 import Login from './components/Login';
 import Register from './components/Register';
 import Dashboard from './components/Dashboard';
-import Activate from './components/Activate';
+import Setup2FA from './components/Setup2FA';
 import Verify2FA from './components/Verify2FA';
 
 function App() {
@@ -12,7 +12,7 @@ function App() {
         <Route path="/" element={<Navigate to="/login" replace />} />
         <Route path="/login" element={<Login />} />
         <Route path="/register" element={<Register />} />
-        <Route path="/activate" element={<Activate />} />
+        <Route path="/setup-2fa" element={<Setup2FA />} />
         <Route path="/verify-2fa" element={<Verify2FA />} />
         <Route path="/dashboard" element={<Dashboard />} />
       </Routes>
